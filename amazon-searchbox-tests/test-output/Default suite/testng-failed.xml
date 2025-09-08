@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)">
+    <classes>
+      <class name="amazonTest.AmazonSearchTests">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="testTwoCharacterUpdate"/>
+          <include name="testTenSuggestionsCheck"/>
+          <include name="testSingleCharacterSuggestion"/>
+          <include name="testDropdownSelection"/>
+        </methods>
+      </class> <!-- amazonTest.AmazonSearchTests -->
+    </classes>
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->

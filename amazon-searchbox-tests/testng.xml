@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Amazon Search Box Suite" verbose="1" parallel="false">
+  <test name="Amazon Search Tests">
+    <classes>
+      <class name="amazonTest.AmazonSearchTests"/>
+    </classes>
+  </test>
+</suite>

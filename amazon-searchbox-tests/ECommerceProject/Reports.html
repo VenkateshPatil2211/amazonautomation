@@ -1,0 +1,1297 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Amazon Search Box - Test Report</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ce8b10435bcbae260c334c0d0c6b61d2c19b6168/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa -report standard">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Automation Suite</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Sept 1, 2025 06:12:39 pm</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="pass" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">testCopyPasteText</p>
+            <p class="text-sm">
+              <span>6:12:39 pm</span> / <span>00:00:03:999</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testCopyPasteText</h5>
+<span class='badge badge-success'>09.01.2025 6:12:39 pm</span>
+<span class='badge badge-danger'>09.01.2025 6:12:43 pm</span>
+<span class='badge badge-default'>00:00:03:999</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:12:42 pm</td>
+        <td>
+          Opened base URL: https://www.amazon.in/
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181242_302_Opened_base_URL__https___www.amazon.in_.png' src="test-output/screenshots/20250901_181242_302_Opened_base_URL__https___www.amazon.in_.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:12:42 pm</td>
+        <td>
+          Typing: kindle
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181242_705_Typing__kindle.png' src="test-output/screenshots/20250901_181242_705_Typing__kindle.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:12:43 pm</td>
+        <td>
+          Copied value: kindle
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181243_349_Copied_value__kindle.png' src="test-output/screenshots/20250901_181243_349_Copied_value__kindle.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:12:43 pm</td>
+        <td>
+          Test passed
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181243_834_SUCCESS_testCopyPasteText.png' src="test-output/screenshots/20250901_181243_834_SUCCESS_testCopyPasteText.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="2"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">testDropdownSelection</p>
+            <p class="text-sm">
+              <span>6:12:44 pm</span> / <span>00:00:25:358</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testDropdownSelection</h5>
+<span class='badge badge-success'>09.01.2025 6:12:44 pm</span>
+<span class='badge badge-danger'>09.01.2025 6:13:09 pm</span>
+<span class='badge badge-default'>00:00:25:358</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:12:45 pm</td>
+        <td>
+          Opened base URL: https://www.amazon.in/
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181245_773_Opened_base_URL__https___www.amazon.in_.png' src="test-output/screenshots/20250901_181245_773_Opened_base_URL__https___www.amazon.in_.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:12:46 pm</td>
+        <td>
+          Typing single character: l
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181246_093_Typing_single_character__l.png' src="test-output/screenshots/20250901_181246_093_Typing_single_character__l.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:12:56 pm</td>
+        <td>
+          Selecting suggestion: labubu doll
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181256_611_Selecting_suggestion__labubu_doll.png' src="test-output/screenshots/20250901_181256_611_Selecting_suggestion__labubu_doll.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:13:09 pm</td>
+        <td>
+          Test passed
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181309_568_SUCCESS_testDropdownSelection.png' src="test-output/screenshots/20250901_181309_568_SUCCESS_testDropdownSelection.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="3"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">testEmptySearchNoRedirect</p>
+            <p class="text-sm">
+              <span>6:13:09 pm</span> / <span>00:00:05:536</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testEmptySearchNoRedirect</h5>
+<span class='badge badge-success'>09.01.2025 6:13:09 pm</span>
+<span class='badge badge-danger'>09.01.2025 6:13:15 pm</span>
+<span class='badge badge-default'>00:00:05:536</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:13:11 pm</td>
+        <td>
+          Opened base URL: https://www.amazon.in/
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181311_455_Opened_base_URL__https___www.amazon.in_.png' src="test-output/screenshots/20250901_181311_455_Opened_base_URL__https___www.amazon.in_.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:13:11 pm</td>
+        <td>
+          Clicking search with empty input
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181311_879_Clicking_search_with_empty_input.png' src="test-output/screenshots/20250901_181311_879_Clicking_search_with_empty_input.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:13:14 pm</td>
+        <td>
+          Comparing URLs to ensure no redirection
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181314_736_Comparing_URLs_to_ensure_no_redirection.png' src="test-output/screenshots/20250901_181314_736_Comparing_URLs_to_ensure_no_redirection.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:13:15 pm</td>
+        <td>
+          Test passed
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181315_133_SUCCESS_testEmptySearchNoRedirect.png' src="test-output/screenshots/20250901_181315_133_SUCCESS_testEmptySearchNoRedirect.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="4"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">testHoverEffectOnSearchButton</p>
+            <p class="text-sm">
+              <span>6:13:15 pm</span> / <span>00:00:02:607</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testHoverEffectOnSearchButton</h5>
+<span class='badge badge-success'>09.01.2025 6:13:15 pm</span>
+<span class='badge badge-danger'>09.01.2025 6:13:17 pm</span>
+<span class='badge badge-default'>00:00:02:607</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:13:16 pm</td>
+        <td>
+          Opened base URL: https://www.amazon.in/
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181316_860_Opened_base_URL__https___www.amazon.in_.png' src="test-output/screenshots/20250901_181316_860_Opened_base_URL__https___www.amazon.in_.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:13:17 pm</td>
+        <td>
+          Hovering over search button
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181317_205_Hovering_over_search_button.png' src="test-output/screenshots/20250901_181317_205_Hovering_over_search_button.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:13:17 pm</td>
+        <td>
+          Test passed
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181317_740_SUCCESS_testHoverEffectOnSearchButton.png' src="test-output/screenshots/20250901_181317_740_SUCCESS_testHoverEffectOnSearchButton.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="5"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">testKeyboardEnterSubmission</p>
+            <p class="text-sm">
+              <span>6:13:17 pm</span> / <span>00:00:05:699</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testKeyboardEnterSubmission</h5>
+<span class='badge badge-success'>09.01.2025 6:13:17 pm</span>
+<span class='badge badge-danger'>09.01.2025 6:13:23 pm</span>
+<span class='badge badge-default'>00:00:05:699</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:13:19 pm</td>
+        <td>
+          Opened base URL: https://www.amazon.in/
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181319_657_Opened_base_URL__https___www.amazon.in_.png' src="test-output/screenshots/20250901_181319_657_Opened_base_URL__https___www.amazon.in_.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:13:20 pm</td>
+        <td>
+          Typing product: headphones
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181320_074_Typing_product__headphones.png' src="test-output/screenshots/20250901_181320_074_Typing_product__headphones.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:13:20 pm</td>
+        <td>
+          Pressing ENTER to search
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181320_615_Pressing_ENTER_to_search.png' src="test-output/screenshots/20250901_181320_615_Pressing_ENTER_to_search.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:13:23 pm</td>
+        <td>
+          Validating results contain product term
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181323_165_Validating_results_contain_product_term.png' src="test-output/screenshots/20250901_181323_165_Validating_results_contain_product_term.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:13:23 pm</td>
+        <td>
+          Test passed
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181323_471_SUCCESS_testKeyboardEnterSubmission.png' src="test-output/screenshots/20250901_181323_471_SUCCESS_testKeyboardEnterSubmission.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="6"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">testRandomCharactersSearch</p>
+            <p class="text-sm">
+              <span>6:13:23 pm</span> / <span>00:00:04:685</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testRandomCharactersSearch</h5>
+<span class='badge badge-success'>09.01.2025 6:13:23 pm</span>
+<span class='badge badge-danger'>09.01.2025 6:13:28 pm</span>
+<span class='badge badge-default'>00:00:04:685</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:13:25 pm</td>
+        <td>
+          Opened base URL: https://www.amazon.in/
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181325_407_Opened_base_URL__https___www.amazon.in_.png' src="test-output/screenshots/20250901_181325_407_Opened_base_URL__https___www.amazon.in_.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:13:25 pm</td>
+        <td>
+          Typing random: @@@@
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181325_757_Typing_random______.png' src="test-output/screenshots/20250901_181325_757_Typing_random______.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:13:28 pm</td>
+        <td>
+          Test passed
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181328_175_SUCCESS_testRandomCharactersSearch.png' src="test-output/screenshots/20250901_181328_175_SUCCESS_testRandomCharactersSearch.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="7"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">testSameWordMultipleTimes</p>
+            <p class="text-sm">
+              <span>6:13:28 pm</span> / <span>00:00:05:093</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testSameWordMultipleTimes</h5>
+<span class='badge badge-success'>09.01.2025 6:13:28 pm</span>
+<span class='badge badge-danger'>09.01.2025 6:13:33 pm</span>
+<span class='badge badge-default'>00:00:05:093</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:13:29 pm</td>
+        <td>
+          Opened base URL: https://www.amazon.in/
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181329_591_Opened_base_URL__https___www.amazon.in_.png' src="test-output/screenshots/20250901_181329_591_Opened_base_URL__https___www.amazon.in_.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:13:30 pm</td>
+        <td>
+          Typing repeated product: shoes shoes shoes
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181329_997_Typing_repeated_product__shoes_shoes_shoes.png' src="test-output/screenshots/20250901_181329_997_Typing_repeated_product__shoes_shoes_shoes.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:13:33 pm</td>
+        <td>
+          Test passed
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181333_281_SUCCESS_testSameWordMultipleTimes.png' src="test-output/screenshots/20250901_181333_281_SUCCESS_testSameWordMultipleTimes.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="8"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">testSearchButtonSubmission</p>
+            <p class="text-sm">
+              <span>6:13:33 pm</span> / <span>00:00:04:471</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testSearchButtonSubmission</h5>
+<span class='badge badge-success'>09.01.2025 6:13:33 pm</span>
+<span class='badge badge-danger'>09.01.2025 6:13:37 pm</span>
+<span class='badge badge-default'>00:00:04:471</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:13:34 pm</td>
+        <td>
+          Opened base URL: https://www.amazon.in/
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181334_503_Opened_base_URL__https___www.amazon.in_.png' src="test-output/screenshots/20250901_181334_503_Opened_base_URL__https___www.amazon.in_.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:13:34 pm</td>
+        <td>
+          Typing product: usb cable
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181334_901_Typing_product__usb_cable.png' src="test-output/screenshots/20250901_181334_901_Typing_product__usb_cable.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:13:35 pm</td>
+        <td>
+          Click search to submit
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181335_414_Click_search_to_submit.png' src="test-output/screenshots/20250901_181335_414_Click_search_to_submit.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:13:37 pm</td>
+        <td>
+          Test passed
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181337_775_SUCCESS_testSearchButtonSubmission.png' src="test-output/screenshots/20250901_181337_775_SUCCESS_testSearchButtonSubmission.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="9"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">testSingleCharacterSuggestion</p>
+            <p class="text-sm">
+              <span>6:13:37 pm</span> / <span>00:00:12:849</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testSingleCharacterSuggestion</h5>
+<span class='badge badge-success'>09.01.2025 6:13:37 pm</span>
+<span class='badge badge-danger'>09.01.2025 6:13:50 pm</span>
+<span class='badge badge-default'>00:00:12:849</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=9</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:13:39 pm</td>
+        <td>
+          Opened base URL: https://www.amazon.in/
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181339_387_Opened_base_URL__https___www.amazon.in_.png' src="test-output/screenshots/20250901_181339_387_Opened_base_URL__https___www.amazon.in_.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:13:39 pm</td>
+        <td>
+          Typing single character: s
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181339_685_Typing_single_character__s.png' src="test-output/screenshots/20250901_181339_685_Typing_single_character__s.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:13:50 pm</td>
+        <td>
+          Suggestions visible: true
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181350_229_Suggestions_visible__true.png' src="test-output/screenshots/20250901_181350_229_Suggestions_visible__true.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:13:50 pm</td>
+        <td>
+          Test passed
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181350_637_SUCCESS_testSingleCharacterSuggestion.png' src="test-output/screenshots/20250901_181350_637_SUCCESS_testSingleCharacterSuggestion.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="10"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">testTenSuggestionsCheck</p>
+            <p class="text-sm">
+              <span>6:13:50 pm</span> / <span>00:00:13:136</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testTenSuggestionsCheck</h5>
+<span class='badge badge-success'>09.01.2025 6:13:50 pm</span>
+<span class='badge badge-danger'>09.01.2025 6:14:03 pm</span>
+<span class='badge badge-default'>00:00:13:136</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=10</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:13:52 pm</td>
+        <td>
+          Opened base URL: https://www.amazon.in/
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181352_440_Opened_base_URL__https___www.amazon.in_.png' src="test-output/screenshots/20250901_181352_440_Opened_base_URL__https___www.amazon.in_.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:13:52 pm</td>
+        <td>
+          Typing single character: s
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181352_798_Typing_single_character__s.png' src="test-output/screenshots/20250901_181352_798_Typing_single_character__s.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:14:03 pm</td>
+        <td>
+          Suggestion count: 10
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181403_350_Suggestion_count__10.png' src="test-output/screenshots/20250901_181403_350_Suggestion_count__10.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:14:03 pm</td>
+        <td>
+          Test passed
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181403_796_SUCCESS_testTenSuggestionsCheck.png' src="test-output/screenshots/20250901_181403_796_SUCCESS_testTenSuggestionsCheck.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="11"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">testTwoCharacterUpdate</p>
+            <p class="text-sm">
+              <span>6:14:03 pm</span> / <span>00:00:13:200</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testTwoCharacterUpdate</h5>
+<span class='badge badge-success'>09.01.2025 6:14:03 pm</span>
+<span class='badge badge-danger'>09.01.2025 6:14:17 pm</span>
+<span class='badge badge-default'>00:00:13:200</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=11</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:14:05 pm</td>
+        <td>
+          Opened base URL: https://www.amazon.in/
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181405_982_Opened_base_URL__https___www.amazon.in_.png' src="test-output/screenshots/20250901_181405_982_Opened_base_URL__https___www.amazon.in_.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:14:06 pm</td>
+        <td>
+          Typing two characters: ip
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181406_364_Typing_two_characters__ip.png' src="test-output/screenshots/20250901_181406_364_Typing_two_characters__ip.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:14:17 pm</td>
+        <td>
+          Test passed
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181416_990_SUCCESS_testTwoCharacterUpdate.png' src="test-output/screenshots/20250901_181416_990_SUCCESS_testTwoCharacterUpdate.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="12"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">testValidProductSearch</p>
+            <p class="text-sm">
+              <span>6:14:17 pm</span> / <span>00:00:05:036</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testValidProductSearch</h5>
+<span class='badge badge-success'>09.01.2025 6:14:17 pm</span>
+<span class='badge badge-danger'>09.01.2025 6:14:22 pm</span>
+<span class='badge badge-default'>00:00:05:036</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=12</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:14:18 pm</td>
+        <td>
+          Opened base URL: https://www.amazon.in/
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181418_825_Opened_base_URL__https___www.amazon.in_.png' src="test-output/screenshots/20250901_181418_825_Opened_base_URL__https___www.amazon.in_.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:14:19 pm</td>
+        <td>
+          Typing product: iphone
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181419_226_Typing_product__iphone.png' src="test-output/screenshots/20250901_181419_226_Typing_product__iphone.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:14:19 pm</td>
+        <td>
+          Click search button
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181419_755_Click_search_button.png' src="test-output/screenshots/20250901_181419_755_Click_search_button.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:14:21 pm</td>
+        <td>
+          Validating results contain product term
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181421_793_Validating_results_contain_product_term.png' src="test-output/screenshots/20250901_181421_793_Validating_results_contain_product_term.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:14:22 pm</td>
+        <td>
+          Test passed
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181422_080_SUCCESS_testValidProductSearch.png' src="test-output/screenshots/20250901_181422_080_SUCCESS_testValidProductSearch.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="13"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">testValidProductSearch</p>
+            <p class="text-sm">
+              <span>6:14:22 pm</span> / <span>00:00:05:570</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testValidProductSearch</h5>
+<span class='badge badge-success'>09.01.2025 6:14:22 pm</span>
+<span class='badge badge-danger'>09.01.2025 6:14:27 pm</span>
+<span class='badge badge-default'>00:00:05:570</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=13</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:14:23 pm</td>
+        <td>
+          Opened base URL: https://www.amazon.in/
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181423_965_Opened_base_URL__https___www.amazon.in_.png' src="test-output/screenshots/20250901_181423_965_Opened_base_URL__https___www.amazon.in_.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:14:24 pm</td>
+        <td>
+          Typing product: laptop
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181424_365_Typing_product__laptop.png' src="test-output/screenshots/20250901_181424_365_Typing_product__laptop.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:14:24 pm</td>
+        <td>
+          Click search button
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181424_890_Click_search_button.png' src="test-output/screenshots/20250901_181424_890_Click_search_button.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:14:27 pm</td>
+        <td>
+          Validating results contain product term
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181427_391_Validating_results_contain_product_term.png' src="test-output/screenshots/20250901_181427_391_Validating_results_contain_product_term.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:14:27 pm</td>
+        <td>
+          Test passed
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181427_667_SUCCESS_testValidProductSearch.png' src="test-output/screenshots/20250901_181427_667_SUCCESS_testValidProductSearch.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="14"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">testValidProductSearch</p>
+            <p class="text-sm">
+              <span>6:14:27 pm</span> / <span>00:00:05:860</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testValidProductSearch</h5>
+<span class='badge badge-success'>09.01.2025 6:14:27 pm</span>
+<span class='badge badge-danger'>09.01.2025 6:14:33 pm</span>
+<span class='badge badge-default'>00:00:05:860</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=14</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:14:29 pm</td>
+        <td>
+          Opened base URL: https://www.amazon.in/
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181429_658_Opened_base_URL__https___www.amazon.in_.png' src="test-output/screenshots/20250901_181429_658_Opened_base_URL__https___www.amazon.in_.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:14:30 pm</td>
+        <td>
+          Typing product: shoes
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181430_062_Typing_product__shoes.png' src="test-output/screenshots/20250901_181430_062_Typing_product__shoes.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:14:30 pm</td>
+        <td>
+          Click search button
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181430_550_Click_search_button.png' src="test-output/screenshots/20250901_181430_550_Click_search_button.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:14:33 pm</td>
+        <td>
+          Validating results contain product term
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181433_254_Validating_results_contain_product_term.png' src="test-output/screenshots/20250901_181433_254_Validating_results_contain_product_term.png">
+    
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:14:33 pm</td>
+        <td>
+          Test passed
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='test-output/screenshots/20250901_181433_546_SUCCESS_testValidProductSearch.png' src="test-output/screenshots/20250901_181433_546_SUCCESS_testValidProductSearch.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Sept 1, 2025 06:12:39 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Sept 1, 2025 06:14:33 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Tests Passed</p>
+<h3>14</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Tests Failed</p>
+<h3>0</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Tests</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'>
+<b>14</b> tests passed
+</small>
+</div>
+<div>
+<small data-tooltip='0%'><b>0</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Log events</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='events-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='25%'><b>14</b> events passed</small></div>
+<div>
+<small data-tooltip='0%'><b>0</b> events failed,
+<b data-tooltip='%'>42</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"testCopyPasteText":3.999,"testDropdownSelection":25.358,"testEmptySearchNoRedirect":5.536,"testHoverEffectOnSearchButton":2.607,"testKeyboardEnterSubmission":5.699,"testRandomCharactersSearch":4.685,"testSameWordMultipleTimes":5.093,"testSearchButtonSubmission":4.471,"testSingleCharacterSuggestion":12.849,"testTenSuggestionsCheck":13.136,"testTwoCharacterUpdate":13.2,"testValidProductSearch":5.036,"testValidProductSearch":5.57,"testValidProductSearch":5.86
+};
+</script>
+<div class="row">
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 14,
+failParent: 0,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 0,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 0,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+passEvents: 14,
+failEvents: 0,
+warningEvents: 0,
+skipEvents: 0,
+infoEvents: 42
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ce8b10435bcbae260c334c0d0c6b61d2c19b6168/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>
